@@ -38,3 +38,16 @@ as a last resort, an ad-hoc chore that serves neither and says so.
 ## Commands
 
 Every repository with a `package.json` has `npm run check`, which runs its typecheck, lint and tests. Each repository's `AGENTS.md` lists its other commands and which of them must pass before a pull request.
+
+## Agent files
+
+The repositories work with any coding agent, so they use only the shared standards:
+
+- `AGENTS.md` at the root holds the instructions ([format](https://agents.md)).
+- `.agents/skills/<name>/SKILL.md` holds a repeatable procedure or runbook, in the
+  [Agent Skills](https://agentskills.io/specification) format. `AGENTS.md` links to each one and says
+  when to use it, because not every agent finds skills by itself.
+- MCP servers are listed by address in `AGENTS.md`. Each person adds them to their own agent.
+- No file that only one agent or editor reads: its own instruction file, settings folder, plugin or MCP
+  configuration.
+- Steps are written as ordinary commands, never as one agent's tools.
