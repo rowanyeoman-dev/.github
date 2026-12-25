@@ -8,8 +8,8 @@
 
 Closes #
 
-<!-- The PR must target `main`. Against any other branch the keyword is silently ignored,
-     no link is created, and merging changes nothing. -->
+<!-- Target `main`, or the branch of the pull request below this one in a stack. The keyword closes
+     the issue only when the change reaches `main`. -->
 
 ## Type
 
