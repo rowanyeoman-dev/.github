@@ -13,7 +13,7 @@
         "source": "github",
         "repo": "polarsource/agent-toolkit"
       },
-      "description": "Polar's own plugin: the polar and polar-sandbox MCP servers and four skills."
+      "description": "Polar's own plugin: the polar and polar-sandbox MCP servers and its skills."
     },
     {
       "name": "better-auth",

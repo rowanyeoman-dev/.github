@@ -18,8 +18,10 @@ deliberately out of scope is named.
 The agent's stage, and it ends at the pull request.
 
 - Work in a git worktree, never in the primary checkout.
-- The pull request must target `main`, or `Closes #N` is silently ignored and merging changes
-  nothing.
+- The pull request targets `main`, or, when it builds on one that isn't merged yet, the branch of the
+  pull request below it in a
+  [stack](https://docs.github.com/en/pull-requests/get-started/about-stacked-prs). `Closes #N` closes
+  the issue only when the change reaches `main`.
 - Tests pass locally before the PR is opened, not after.
 - Read your own diff before handing it over. Self-review is not a substitute for the review gate,
   and the review gate is not a substitute for reading your own work.
@@ -37,4 +39,6 @@ as a last resort, an ad-hoc chore that serves neither and says so.
 
 ## Commands
 
-Every repository with a `package.json` has `npm run check`, which runs its typecheck, lint and tests. Each repository's `AGENTS.md` lists its other commands and which of them must pass before a pull request.
+Every repository with a `package.json` has `npm run check`, which runs its typecheck, lint and tests.
+Each repository's `AGENTS.md` lists its other commands and which of them must pass before a pull
+request.
