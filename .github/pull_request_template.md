@@ -49,6 +49,11 @@ Add the repo's own build and dist checks from its `AGENTS.md`.
 
 <!-- For visual changes: a screenshot, or the preview URL Cloudflare posts for this branch. -->
 
+## Docs
+
+<!-- When people will see or do something differently in the app: the slc-docs pull request, or why no
+     page changes. Otherwise "None". -->
+
 ## Risk and rollback
 
 <!-- What could break, and how to undo it. Write "None" only if that is true. -->
