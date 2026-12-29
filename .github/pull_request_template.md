@@ -51,7 +51,7 @@ Add the repo's own build and dist checks from its `AGENTS.md`.
 
 ## Docs
 
-<!-- When people will see or do something differently in the app: the slc-docs pull request, or why no
+<!-- When people will see or do something differently in the app: the pages changed here, or why no
      page changes. Otherwise "None". -->
 
 ## Risk and rollback
