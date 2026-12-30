@@ -8,8 +8,8 @@
 
 Closes #
 
-<!-- Target `main`, or the branch of the pull request below this one in a stack. The keyword closes
-     the issue only when the change reaches `main`. -->
+<!-- Target `staging`, or the branch of the pull request below this one in a stack; `main` where the
+     repository has no `staging`. The keyword closes the issue only when the change reaches `main`. -->
 
 ## Type
 
