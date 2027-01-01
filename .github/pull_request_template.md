@@ -8,8 +8,9 @@
 
 Closes #
 
-<!-- Target `staging`, or the branch of the pull request below this one in a stack; `main` where the
-     repository has no `staging`. The keyword closes the issue only when the change reaches `main`. -->
+<!-- Target the version branch `v/<version>`, or the branch of the pull request below this one in a stack;
+     `staging` for a fix to what is tested there; `main` where the repository has no `staging`. The keyword
+     closes the issue only in a pull request into `main`, so the release repeats it. -->
 
 ## Type
 
